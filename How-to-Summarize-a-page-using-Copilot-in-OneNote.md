@@ -7,6 +7,7 @@ This guide walks users through the process of generating a concise summary of an
 * 	A OneNote page with sufficient content (e.g., lecture notes, meeting minutes, or research outlines).
 * 	Basic familiarity with navigating OneNote.
 
+![](https://github.com/Danish-Kayani/Writing-Samples/blob/main/WhatsApp%20Image%202025-05-21%20at%2012.27.53%20AM.jpeg)
 
 ### Steps
 _In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
