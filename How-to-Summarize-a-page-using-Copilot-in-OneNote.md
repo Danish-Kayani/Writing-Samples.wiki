@@ -12,6 +12,10 @@ This guide walks users through the process of generating a concise summary of an
 ### Steps
 1. Open the desired OneNote notebook and select the page you want to summarize by clicking 'Add Page'.
 
+![](https://github.com/Danish-Kayani/Writing-Samples/blob/main/Addpage.png)
+
+2. Click the Copilot icon located in the toolbar or sidebar.
+
 ![](https://github.com/Danish-Kayani/Writing-Samples/blob/main/Iconarrow.jpg)
 ### Result
 _In this section provide information on the expected result, once the user performs the steps of the task._
