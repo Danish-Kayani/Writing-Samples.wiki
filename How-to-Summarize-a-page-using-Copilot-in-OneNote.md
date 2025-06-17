@@ -10,7 +10,9 @@ This guide walks users through the process of generating a concise summary of an
 ![](https://github.com/Danish-Kayani/Writing-Samples/blob/main/WhatsApp%20Image%202025-05-21%20at%2012.27.53%20AM.jpeg)
 
 ### Steps
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
+1. Open the desired OneNote notebook and select the page you want to summarize by clicking 'Add Page'.
+
+![](https://github.com/Danish-Kayani/Writing-Samples/blob/main/Iconarrow.jpg)
 ### Result
 _In this section provide information on the expected result, once the user performs the steps of the task._
 ### Example
