@@ -12,5 +12,23 @@ The Smart Table Creator helps users transform a disorganized list or pasted data
 - Smart grouping to minimize visual clutter
 - One-click cleanup tools to fix merged cells, inconsistent spacing, or misaligned rows 
 
+![](https://github.com/Danish-Kayani/Writing-Samples/blob/main/Table%20raw.png)
+
+*Figure 1: Raw data showing unorganized formatting.*
+
+![](https://github.com/Danish-Kayani/Writing-Samples/blob/main/tab%20arrow.png)
+
+*Figure 2: Convert to Table Tab.*
 ### Example
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+A list of U.S products subject to counter tariffs from Canada. The Smart Table Creator:
+ 
+- Identifies patterns in location, date, and contact info
+- Suggests headers like 'Tariff Rate' and 'Effective Date'
+- Applies filters and freezes header rows for ease of navigation
+- Removes blank rows and auto-expands wrapped text fields
+
+This transforms raw data into a polished table that can be easily shared and analyzed for informed decisions.
+
+![](https://github.com/Danish-Kayani/Writing-Samples/blob/main/new%20table.png)
+
+*Figure 3: Final version after cleanup with sortable columns and grouped categories.*
