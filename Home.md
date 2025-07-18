@@ -11,8 +11,8 @@ Feel free to explore — and thank you for visiting!
 
 ## 📚 Writing Samples
 
-- [How to Summarize a Page Using Copilot](./How-to-Summarize-a-Page-Using-Copilot)
-- [Smart Table Creator for Google Sheets](./Smart-Table-Creator-for-Google-Sheets)
+- [How to Summarize a Page Using Copilot](https://github.com/Danish-Kayani/Writing-Samples/wiki/How-to-Summarize-a-Page-Using-Copilot-in-OneNote)
+- [Smart Table Creator for Google Sheets](https://github.com/Danish-Kayani/Writing-Samples/wiki/Smart-Table-Creator-for-Google-Sheets)
 
 📬 **To connect or learn more**, visit my [GitHub profile](https://github.com/Danish-Kayani) or reach out on [LinkedIn](https://www.linkedin.com/in/danish-kayani-50851516b/).
 
