@@ -13,6 +13,8 @@ Feel free to explore — and thank you for visiting!
 
 - [How to Summarize a Page Using Copilot](https://github.com/Danish-Kayani/Writing-Samples/wiki/How-to-Summarize-a-Page-Using-Copilot-in-OneNote)
  _A walkthrough on summarizing documentation using GitHub Copilot's inline features._
+- [Samsung Notes Backup Config (JSON)](https://github.com/Danish-Kayani/Writing-Samples/wiki/Samsung-Notes-Backup-Config-(JSON))  
+  _A JSON configuration example with embedded documentation for managing backup and restore settings in Samsung Notes._
 - [Smart Table Creator for Google Sheets](https://github.com/Danish-Kayani/Writing-Samples/wiki/Smart-Table-Creator-for-Google-Sheets)
  _A technical explanation and user guide for automating table generation with formulas._
 
