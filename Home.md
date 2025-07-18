@@ -12,7 +12,9 @@ Feel free to explore — and thank you for visiting!
 ## 📚 Writing Samples
 
 - [How to Summarize a Page Using Copilot](https://github.com/Danish-Kayani/Writing-Samples/wiki/How-to-Summarize-a-Page-Using-Copilot-in-OneNote)
+ _A walkthrough on summarizing documentation using GitHub Copilot's inline features._
 - [Smart Table Creator for Google Sheets](https://github.com/Danish-Kayani/Writing-Samples/wiki/Smart-Table-Creator-for-Google-Sheets)
+ _A technical explanation and user guide for automating table generation with formulas._
 
 📬 **To connect or learn more**, visit my [GitHub profile](https://github.com/Danish-Kayani) or reach out on [LinkedIn](https://www.linkedin.com/in/danish-kayani-50851516b/).
 
