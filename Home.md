@@ -9,6 +9,6 @@ Welcome! This Wiki showcases my writing portfolio, including:
 Each page represents a sample or article I've written.  
 Feel free to explore — and thank you for visiting!
 
-📬 **To connect or learn more**, visit my [GitHub profile](https://github.com/Danish-Kayani) or reach out on [LinkedIn](https://www.linkedin.com/).
+📬 **To connect or learn more**, visit my [GitHub profile](https://github.com/Danish-Kayani) or reach out on [LinkedIn](https://www.linkedin.com/in/danish-kayani-50851516b/).
 
 ➡️ Use the sidebar to browse available samples.
