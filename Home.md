@@ -1,1 +1,14 @@
-Welcome to the Writing-Samples wiki!
+# 📝 Writing Samples by Danish Kayani
+
+Welcome! This Wiki showcases my writing portfolio, including:
+
+- ✍️ Technical documentation
+- 🛠️ User guides
+- 🧩 Structured content in Markdown, XML, and JSON
+
+Each page represents a sample or article I've written.  
+Feel free to explore — and thank you for visiting!
+
+📬 **To connect or learn more**, visit my [GitHub profile](https://github.com/Danish-Kayani) or reach out on [LinkedIn](https://www.linkedin.com/).
+
+➡️ Use the sidebar to browse available samples.
