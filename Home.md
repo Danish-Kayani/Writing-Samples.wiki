@@ -11,6 +11,8 @@ Feel free to explore — and thank you for visiting!
 
 ## 📚 Writing Samples
 
+- [JSON vs XML: How APIs Share Data](https://github.com/Danish-Kayani/Writing-Samples/blob/main/json-xml-api-data-formats.md) 
+  _A walkthrough comparing JSON and XML formats for data exchange in APIs, highlighting structure, readability, and use cases._
 - [How to Summarize a Page Using Copilot](https://github.com/Danish-Kayani/Writing-Samples/wiki/How-to-Summarize-a-Page-Using-Copilot-in-OneNote)
  _A walkthrough on summarizing documentation using GitHub Copilot's inline features._
 - [Samsung Notes Backup Config (JSON)](https://github.com/Danish-Kayani/Writing-Samples/wiki/Samsung-Notes-Backup-Config-(JSON))  
