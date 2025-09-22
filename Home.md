@@ -11,6 +11,7 @@ Feel free to explore — and thank you for visiting!
 
 ## 📚 Writing Samples
 
+- [**Sample Stripe API Documentation**](https://github.com/Danish-Kayani/Writing-Samples/wiki/Sample-Stripe-API-Documentation): An overview of Stripe’s API, showing how to explain payment workflows like managing customers, processing transactions, and issuing refunds.
 - [JSON vs XML: How APIs Share Data](https://github.com/Danish-Kayani/Writing-Samples/blob/main/json-xml-api-data-formats.md) 
   _A walkthrough comparing JSON and XML formats for data exchange in APIs, highlighting structure, readability, and use cases._
 - [How to Summarize a Page Using Copilot](https://github.com/Danish-Kayani/Writing-Samples/wiki/How-to-Summarize-a-Page-Using-Copilot-in-OneNote)
